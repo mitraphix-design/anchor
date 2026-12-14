@@ -13,6 +13,14 @@ Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this suite is opt
 
 ---
 
+## 🎬 Video Demonstration
+
+[![Mitraphix Anchor Tools Video Demonstration](https://img.youtube.com/vi/jGz4z0P8EDA/hqdefault.jpg)](https://youtu.be/jGz4z0P8EDA)
+
+Click the thumbnail above to watch the demonstration on YouTube.
+
+---
+
 ## 🚀 Core Technical Highlights
 
 * **Modular Architecture for Stability:** The suite deliberately separates extrema placement from redundant anchor selection into two distinct tools. Merging both operations into a single monolithic script creates excessive memory overhead and risks crashing Adobe Illustrator during complex path calculations on dense vectors or outlined fonts.
